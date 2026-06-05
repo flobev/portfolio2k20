@@ -20,10 +20,8 @@ nav {
     flex: 1 1 40rem;
   }
   a:hover {
-    padding: 1rem 2rem;
     color: black;
-    border: solid 4px #515151;
-    border-radius: 2rem;
+    text-decoration: underline;
   }
 }
 
@@ -81,10 +79,8 @@ nav {
 }
 
 .active {
-  padding: 1rem 2rem;
-  border-radius: 2rem;
   color: black;
-  border: solid 4px black !important;
+  text-decoration: underline;
 }
 
 .intro-text,
