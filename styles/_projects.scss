@@ -2,12 +2,18 @@
   width: 90%;
   margin: auto;
   min-height: 90vh;
-  @include flex(space-between, center, row);
+  @include flex(space-evenly, center, column);
   text-align: center;
   flex-wrap: wrap;
   margin-bottom: 4rem;
+  h1 {
+    font-size: 5rem;
+  }
   h2 {
     margin: 2rem;
+  }
+  img {
+    width: 20rem;
   }
 }
 
@@ -15,3 +21,4 @@
 .elena {
   flex: 1 1 40rem;
 }
+
